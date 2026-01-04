@@ -1,0 +1,14 @@
+.aqi-page { padding: 2rem; min-height: calc(100vh - 80px); }
+.aqi-container { max-width: 920px; margin: 0 auto; background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+.search-form { display:flex; gap:0.6rem; margin:1rem 0 1.5rem; }
+.search-input { flex:1; padding:0.7rem 1rem; border:1px solid #ddd; border-radius:8px; }
+.search-btn { padding:0.7rem 1rem; background:linear-gradient(135deg,#667eea,#764ba2); color:white; border:none; border-radius:8px; cursor:pointer; }
+.location-card { padding:0.8rem 1rem; background:#f8f9fa; border-radius:8px; margin-bottom:1rem; }
+.aqi-card { padding:1rem; background:linear-gradient(90deg,#fff,#f8f9fa); border-radius:8px; margin-bottom:1rem; }
+.measurements { display:flex; gap:0.6rem; flex-wrap:wrap; margin-top:0.6rem }
+.measure { background:white; padding:0.6rem 0.8rem; border-radius:6px; border:1px solid #eee; min-width:140px }
+.param { font-weight:700; color:#333 }
+.value { color:#667eea; font-weight:700 }
+.last { color:#888; font-size:0.8rem; margin-top:0.3rem }
+.error { color:#ff4757; margin-top:1rem }
+.tips { margin-top:1.2rem; color:#666 }

@@ -1,0 +1,196 @@
+.museum-detail {
+  min-height: calc(100vh - 80px);
+  padding: 2rem;
+}
+
+.museum-detail-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  padding: 3rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.back-button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  transition: background 0.3s;
+}
+
+.back-button:hover {
+  background: #5568d3;
+}
+
+.museum-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #eee;
+}
+
+.museum-icon-large {
+  font-size: 4rem;
+}
+
+.museum-header h1 {
+  color: #667eea;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.museum-location {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.museum-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.info-card {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.info-card h3 {
+  color: #667eea;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.info-card p {
+  color: #555;
+}
+
+.museum-description-full {
+  margin-bottom: 2rem;
+}
+
+.museum-description-full h2 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.museum-description-full p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.museum-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 0.75rem 2rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.action-btn:hover:not(:disabled) {
+  background: #5568d3;
+  transform: translateY(-2px);
+}
+
+.action-btn.active {
+  background: #28a745;
+}
+
+.action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.exhibits-section {
+  margin-top: 3rem;
+}
+
+.exhibits-section h2 {
+  color: #667eea;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.exhibits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.exhibit-card {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  transition: transform 0.3s;
+}
+
+.exhibit-card:hover {
+  transform: translateX(5px);
+}
+
+.exhibit-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.exhibit-card h3 {
+  color: #667eea;
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+}
+
+.exhibit-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.error-message {
+  text-align: center;
+  padding: 3rem;
+  color: white;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .museum-detail-container {
+    padding: 1.5rem;
+  }
+
+  .museum-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .museum-header h1 {
+    font-size: 2rem;
+  }
+
+  .exhibits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+

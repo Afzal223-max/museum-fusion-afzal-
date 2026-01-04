@@ -1,0 +1,22 @@
+.app-footer{
+  background: linear-gradient(180deg, #f4f6ff 0%, #eef2ff 100%);
+  padding: 12px 20px;
+  border-top: 1px solid #e6e9ff;
+  margin-top: 2rem;
+}
+.app-footer{ animation: slideUp 600ms ease both }
+.footer-inner{
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.credit{ display:flex; align-items:center; gap:12px }
+.footer-avatar{ width:56px; height:56px; border-radius:50%; object-fit:cover; border:2px solid #fff; box-shadow:0 4px 12px rgba(102,126,234,0.12) }
+.credit-text{ line-height:1 }
+.made-by{ font-weight:700; color:#333 }
+.subtitle{ font-size:0.85rem; color:#667eea; text-transform:lowercase }
+.footer-right{ color:#777; font-size:0.9rem }
+@media (max-width:700px){ .footer-inner{ flex-direction:column; align-items:center } .footer-right{ margin-top:8px } }

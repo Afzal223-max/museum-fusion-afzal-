@@ -1,0 +1,14 @@
+.chatbox{position:fixed;right:18px;bottom:18px;width:340px;background:#fff;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,0.12);overflow:hidden;z-index:1200}
+.chatbox.min{height:48px;width:200px}
+.chat-header{display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0.8rem;background:linear-gradient(90deg,#667eea,#764ba2);color:white}
+.chat-actions button{background:transparent;border:none;color:white;margin-left:6px;cursor:pointer}
+.chat-body{display:flex;flex-direction:column;height:360px}
+.messages{flex:1;padding:0.8rem;overflow:auto;background:#f6f8ff}
+.chat-message{background:white;padding:0.6rem;border-radius:8px;margin-bottom:0.6rem;border:1px solid #eee}
+.chat-message.me{background:linear-gradient(90deg,#e8f4ff,#fff);border-color:#cfe8ff}
+.chat-meta{display:flex;justify-content:space-between;margin-bottom:0.4rem;font-size:0.85rem;color:#444}
+.chat-text{font-size:0.95rem;color:#222}
+.chat-input{display:flex;padding:0.6rem;background:white;border-top:1px solid #eee}
+.chat-input input{flex:1;padding:0.6rem;border:1px solid #ddd;border-radius:8px}
+.chat-input button{margin-left:8px;padding:0.5rem 0.8rem;background:linear-gradient(90deg,#667eea,#764ba2);color:white;border:none;border-radius:8px}
+.admin-msg-actions{margin-top:6px}

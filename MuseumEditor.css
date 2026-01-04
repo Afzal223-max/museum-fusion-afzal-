@@ -1,0 +1,247 @@
+.museum-editor {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.editor-header h2 {
+  margin: 0;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.btn-add-museum {
+  padding: 0.8rem 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-add-museum:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.editor-layout {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 2rem;
+}
+
+.museums-list-panel {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.museums-list-panel h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.museums-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.museums-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.museums-list::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+.museum-list-item {
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-left: 4px solid transparent;
+}
+
+.museum-list-item:hover {
+  background: #e8e9ff;
+  border-left-color: #667eea;
+}
+
+.museum-list-item.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-left-color: white;
+}
+
+.museum-list-info h4 {
+  margin: 0 0 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+.rating {
+  font-size: 0.9rem;
+}
+
+/* Form Styles */
+.museum-editor-panel {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-edit, .btn-delete, .btn-save, .btn-cancel {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-edit { background: #ffc107; color: #333; }
+.btn-delete { background: #dc3545; color: white; }
+.btn-save { background: #28a745; color: white; }
+.btn-cancel { background: #6c757d; color: white; }
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #444;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.image-preview {
+  margin-top: 1rem;
+  max-width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.form-actions-bottom {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* New Card Styles */
+.museum-list-item.classic {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: none;
+  font-family: 'Georgia', serif;
+}
+.museum-list-item.classic:hover {
+  background: #f4f4f4;
+  border-color: #999;
+}
+.museum-list-item.classic.active {
+  background: #444;
+  color: white;
+  border-color: #000;
+}
+
+.museum-list-item.glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+}
+.museum-list-item.glass:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+.museum-list-item.glass.active {
+  background: rgba(102, 126, 234, 0.6);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.museum-list-item.neon {
+  background: #000;
+  color: #0f0;
+  border: 1px solid #0f0;
+  box-shadow: 0 0 5px #0f0;
+  font-family: 'Courier New', monospace;
+}
+.museum-list-item.neon:hover {
+  box-shadow: 0 0 15px #0f0;
+  background: #111;
+}
+.museum-list-item.neon.active {
+  background: #0f0;
+  color: #000;
+  box-shadow: 0 0 20px #0f0;
+}
+
+.museum-list-item.minimal {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #eee;
+  border-radius: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+.museum-list-item.minimal:hover {
+  background: transparent;
+  padding-left: 10px;
+}
+.museum-list-item.minimal.active {
+  background: transparent;
+  color: #667eea;
+  border-bottom: 2px solid #667eea;
+  font-weight: bold;
+}
